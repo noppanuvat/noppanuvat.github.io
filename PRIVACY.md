@@ -126,9 +126,10 @@ cannot guarantee absolute security.
 
 ### 8. Children
 
-You must be at least 17 years old to use the app. Because the browser can open
-any website, it provides unrestricted web access and is not directed to
-children.
+You must meet the minimum age shown on the app's App Store page: 16+ on Apple's
+current age-rating scale, or 17+ on devices running an operating system earlier
+than iOS 26. Because the browser can open any website, the app provides
+unrestricted web access and is not directed to children.
 
 ### 9. International transfers
 
@@ -256,7 +257,9 @@ Apple และ Google เก็บข้อมูลตามนโยบาย
 
 ### 8. เด็ก
 
-คุณต้องมีอายุอย่างน้อย 17 ปีจึงจะใช้งานแอปได้ เนื่องจากเบราว์เซอร์สามารถเปิดเว็บไซต์ใดก็ได้
+คุณต้องมีอายุตามเกณฑ์ขั้นต่ำที่แสดงบนหน้า App Store ของแอป
+(**16+** ตามสเกลเรตติ้งปัจจุบัน หรือ **17+** บนอุปกรณ์ที่ใช้ระบบปฏิบัติการก่อน iOS 26)
+เนื่องจากเบราว์เซอร์สามารถเปิดเว็บไซต์ใดก็ได้
 แอปจึงเปิดเว็บได้โดยไม่มีข้อจำกัดและไม่ได้มุ่งเป้าไปที่เด็ก
 
 ### 9. การโอนข้อมูลระหว่างประเทศ

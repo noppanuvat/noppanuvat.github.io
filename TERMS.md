@@ -38,9 +38,11 @@ an active auto-renewable subscription.
 
 ### 3. Acceptable use
 
-You must be at least 17 years old to use the app. Do not use the app to break
-the law, infringe copyright or other rights, bypass digital rights management,
-or access content you are not authorized to access.
+You must meet the minimum age shown on the app's App Store page. That rating is
+16+ on Apple's current age-rating scale, and 17+ on devices running an operating
+system earlier than iOS 26. Do not use the app to break the law, infringe
+copyright or other rights, bypass digital rights management, or access content
+you are not authorized to access.
 Do not attempt to bypass the subscription, the trial, or the driving lock, and
 do not interfere with the app's normal operation.
 
@@ -158,7 +160,8 @@ ME CAR เป็นแอปนำทางและเบราว์เซอ�
 
 ### 3. การใช้งานที่ยอมรับได้
 
-คุณต้องมีอายุอย่างน้อย 17 ปีจึงจะใช้งานแอปได้
+คุณต้องมีอายุตามเกณฑ์ขั้นต่ำที่แสดงบนหน้า App Store ของแอป
+(**16+** ตามสเกลเรตติ้งปัจจุบัน หรือ **17+** บนอุปกรณ์ที่ใช้ระบบปฏิบัติการก่อน iOS 26)
 ห้ามใช้แอปเพื่อฝ่าฝืนกฎหมาย ละเมิดลิขสิทธิ์หรือสิทธิอื่น เลี่ยงระบบจัดการสิทธิ์ดิจิทัล (DRM)
 หรือเข้าถึงเนื้อหาที่คุณไม่มีสิทธิ์ ห้ามพยายามเลี่ยงการสมัครสมาชิก ช่วงทดลองใช้
 หรือระบบล็อกขณะขับ และห้ามรบกวนการทำงานปกติของแอป
