@@ -1,4 +1,4 @@
-# ME CAR — Privacy Policy / นโยบายความเป็นส่วนตัว
+# Me Navigation Browse — Privacy Policy / นโยบายความเป็นส่วนตัว
 
 <!-- Published at https://noppanuvat.github.io/PRIVACY. Support: admin_support@meturr.online -->
 
@@ -6,13 +6,13 @@ Last updated: 11 December 2026
 
 ## English
 
-ME CAR (“the app”, “we”) is a navigation and web-browsing app for iPhone and
+Me Navigation Browse (“the app”, “we”) is a navigation and web-browsing app for iPhone and
 CarPlay. This policy explains which data the app processes, why, and what
 choices you have.
 
 ### 1. Who we are
 
-The data controller is the developer of ME CAR as listed on the app's App Store
+The data controller is the developer of Me Navigation Browse as listed on the app's App Store
 page. You can reach us at `admin_support@meturr.online`.
 
 The app has no user account and no backend server of ours. Almost everything it
@@ -36,7 +36,7 @@ services and Google AdMob, described below.
 - **Browser data.** Favourites, bookmarks and browsing history are stored in the
   app's local preferences. Web pages you open store cookies, local storage and
   cache inside the app's web view, as they would in any browser. The browser
-  identifies itself with a user agent, which you can change in Settings. Search
+  identifies itself with a desktop user agent, on both screens. Search
   text that is not a URL is sent to DuckDuckGo to produce results. Site icons are
   downloaded from the website you saved. Websites and media servers you open
   receive your IP address and whatever you submit to them, under their own
@@ -111,7 +111,7 @@ cannot guarantee absolute security.
 ### 7. Your choices and rights
 
 - Change or revoke location permission in iOS Settings → Privacy & Security →
-  Location Services → ME CAR.
+  Location Services → Me Navigation Browse.
 - Change tracking permission in iOS Settings → Privacy & Security → Tracking.
 - Change advertising consent and open **Privacy Options** from the app's premium
   settings where required.
@@ -151,12 +151,12 @@ We may update this policy and will change the date above. Contact:
 
 ## ภาษาไทย
 
-ME CAR (“แอป”, “เรา”) เป็นแอปนำทางและเบราว์เซอร์สำหรับ iPhone และ CarPlay
+Me Navigation Browse (“แอป”, “เรา”) เป็นแอปนำทางและเบราว์เซอร์สำหรับ iPhone และ CarPlay
 นโยบายนี้อธิบายว่าแอปประมวลผลข้อมูลใด เพราะเหตุใด และคุณมีทางเลือกอะไรบ้าง
 
 ### 1. เราคือใคร
 
-ผู้ควบคุมข้อมูลคือผู้พัฒนา ME CAR ตามที่ระบุในหน้า App Store ของแอป
+ผู้ควบคุมข้อมูลคือผู้พัฒนา Me Navigation Browse ตามที่ระบุในหน้า App Store ของแอป
 ติดต่อได้ที่ `admin_support@meturr.online`
 
 แอปไม่มีระบบบัญชีผู้ใช้และไม่มีเซิร์ฟเวอร์ของเราเอง ข้อมูลเกือบทั้งหมดอยู่บนอุปกรณ์ของคุณ
@@ -176,7 +176,7 @@ ME CAR (“แอป”, “เรา”) เป็นแอปนำทาง�
   ในโฟลเดอร์ Documents ของแอปบนอุปกรณ์
 - **ข้อมูลเบราว์เซอร์** — รายการโปรด บุ๊กมาร์ก และประวัติการเข้าชมเก็บในการตั้งค่าภายในแอป
   หน้าเว็บที่คุณเปิดจะเก็บคุกกี้ local storage และแคชไว้ใน Web View ของแอป
-  เหมือนเบราว์เซอร์ทั่วไป เบราว์เซอร์ระบุตัวตนด้วย user agent ซึ่งคุณเปลี่ยนได้ในการตั้งค่า
+  เหมือนเบราว์เซอร์ทั่วไป เบราว์เซอร์ระบุตัวตนด้วย user agent แบบเดสก์ท็อป
   ข้อความค้นหาที่ไม่ใช่ URL จะถูกส่งไปยัง DuckDuckGo เพื่อสร้างผลลัพธ์
   ไอคอนเว็บไซต์จะถูกดาวน์โหลดจากเว็บที่คุณบันทึก เว็บไซต์และเซิร์ฟเวอร์สื่อที่คุณเปิด
   จะได้รับ IP address และข้อมูลที่คุณส่งให้เว็บนั้น ภายใต้นโยบายความเป็นส่วนตัวของเว็บนั้น
@@ -194,8 +194,8 @@ ME CAR (“แอป”, “เรา”) เป็นแอปนำทาง�
   App Tracking Transparency ตัวระบุโฆษณาอาจถูกใช้เพื่อปรับแต่งและวัดผลโฆษณา
   หากคุณปฏิเสธ จะแสดงโฆษณาแบบไม่ปรับแต่งตามบุคคล เมื่อข้อความความยินยอมกำหนด
   แอปมีปุ่ม **Privacy Options** ให้เปลี่ยนตัวเลือก ไม่มีการแสดงโฆษณาหรือหน้าขอความยินยอมบน CarPlay
-- **การตั้งค่า** — ภาษา รูปแบบการแสดงผล การตั้งค่าระบบล็อกขณะขับ และ user agent
-  ของเบราว์เซอร์ เก็บไว้ในการตั้งค่าภายในเครื่อง
+- **การตั้งค่า** — ภาษา รูปแบบการแสดงผล และการตั้งค่าระบบล็อกขณะขับ
+  เก็บไว้ในการตั้งค่าภายในเครื่อง
 - **ข้อมูลวินิจฉัย** — แอปเขียน log ภายในเครื่องผ่านระบบ logging ของ Apple
   เพื่อแก้ปัญหาการนำทาง การเล่นวิดีโอบนเว็บ และการเชื่อมต่อ CarPlay
   log นี้อยู่ในเครื่อง เว้นแต่คุณเลือกส่งให้ฝ่ายสนับสนุน
@@ -243,7 +243,7 @@ Apple และ Google เก็บข้อมูลตามนโยบาย
 ### 7. ทางเลือกและสิทธิของคุณ
 
 - เปลี่ยนหรือเพิกถอนสิทธิ์ตำแหน่งได้ที่ iOS Settings → Privacy & Security →
-  Location Services → ME CAR
+  Location Services → Me Navigation Browse
 - เปลี่ยนสิทธิ์การติดตามได้ที่ iOS Settings → Privacy & Security → Tracking
 - เปลี่ยนความยินยอมโฆษณาและเปิด **Privacy Options** จากหน้าตั้งค่าสมาชิกในแอป
   เมื่อกฎหมายกำหนด
