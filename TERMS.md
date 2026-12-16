@@ -1,4 +1,4 @@
-# ME CAR — Terms of Use / ข้อกำหนดการใช้งาน
+# Me Navigation Browse — Terms of Use / ข้อกำหนดการใช้งาน
 
 <!-- Published at https://noppanuvat.github.io/TERMS. Support: admin_support@meturr.online -->
 
@@ -8,10 +8,10 @@ Last updated: 11 December 2026
 
 ### 1. The service
 
-ME CAR is a navigation and web-browsing app for iPhone and CarPlay. It shows a
+Me Navigation Browse is a navigation and web-browsing app for iPhone and CarPlay. It shows a
 map with search, saved places and turn-by-turn guidance, and it embeds a web
 browser that can be shown on the car display while the vehicle is parked. The
-browser also has a theater mode for video websites you open yourself.
+browser also has a full-screen mode for video websites you open yourself.
 
 The app is free to try for seven days. After the trial, continued use requires
 an active auto-renewable subscription.
@@ -49,7 +49,7 @@ do not interfere with the app's normal operation.
 You are responsible for the websites you open, the searches you make, the
 places, favourites and bookmarks you save, and for complying with the terms of
 the websites and media services you use. DRM-protected or region-restricted
-content may not play in the browser, and ME CAR does not provide a way around
+content may not play in the browser, and Me Navigation Browse does not provide a way around
 those restrictions.
 
 ### 4. Navigation and safety
@@ -64,11 +64,13 @@ navigation. Do not interact with the screen while driving.
 Use the browser and any video features only when the vehicle is parked and it is
 safe and legal to do so. A Settings switch, **“Hide browser while moving”**,
 is enabled by default: while it is on, the app measures speed and hides the
-browser on both the iPhone and CarPlay when the vehicle is moving or the speed
-is unknown. You may turn the switch off, but then the app does not measure speed
-and the browser stays available even while moving. That may be illegal or unsafe
-in your country, and you accept that risk. The driver remains responsible for the
-vehicle at all times.
+browser on both the iPhone and CarPlay when the vehicle is moving. If the speed
+becomes unknown, the browser may stay visible for a short grace period (about
+30 seconds) before it is hidden, so a temporary loss of GPS in a parking area
+does not interrupt a parked session. You may turn the switch off, but then the
+app does not measure speed and the browser stays available even while moving.
+That may be illegal or unsafe in your country, and you accept that risk. The
+driver remains responsible for the vehicle at all times.
 
 The CarPlay screen never shows ads or purchase options. After the trial ends,
 the car screen shows a message asking you to subscribe on the iPhone.
@@ -77,7 +79,7 @@ the car screen shows a message asking you to subscribe on the iPhone.
 
 The app connects directly to websites and media servers you choose, and it uses
 Apple Maps (MapKit) and Google AdMob. Those services are governed by their own
-terms and privacy policies, not by these terms. ME CAR does not control, endorse
+terms and privacy policies, not by these terms. Me Navigation Browse does not control, endorse
 or take responsibility for third-party content.
 
 ### 7. Advertising
@@ -85,7 +87,7 @@ or take responsibility for third-party content.
 The free trial is supported by banner ads on the iPhone. Ads are requested only
 after the consent flow where consent is required, and subscribers do not see
 app-provided banner ads. Websites and third-party videos may contain their own
-advertising, which is not controlled by ME CAR. No ads are shown on CarPlay.
+advertising, which is not controlled by Me Navigation Browse. No ads are shown on CarPlay.
 
 ### 8. Intellectual property
 
@@ -135,9 +137,9 @@ your country of residence.
 
 ### 1. บริการ
 
-ME CAR เป็นแอปนำทางและเบราว์เซอร์สำหรับ iPhone และ CarPlay มีแผนที่พร้อมค้นหา
+Me Navigation Browse เป็นแอปนำทางและเบราว์เซอร์สำหรับ iPhone และ CarPlay มีแผนที่พร้อมค้นหา
 สถานที่ที่บันทึกไว้ และการนำทางแบบบอกทีละช่วง พร้อมเบราว์เซอร์ที่แสดงบนจอรถได้
-ขณะจอด รวมถึงโหมดโรงภาพยนตร์สำหรับเว็บวิดีโอที่คุณเปิดเอง
+ขณะจอด รวมถึงโหมดเต็มจอสำหรับเว็บวิดีโอที่คุณเปิดเอง
 
 แอปใช้งานฟรี 7 วัน หลังจากนั้นต้องมีสมาชิกแบบต่ออายุอัตโนมัติที่ใช้งานอยู่เพื่อใช้ต่อ
 
@@ -168,7 +170,7 @@ ME CAR เป็นแอปนำทางและเบราว์เซอ�
 
 คุณรับผิดชอบเว็บไซต์ที่คุณเปิด คำค้นที่คุณค้นหา สถานที่ รายการโปรด และบุ๊กมาร์กที่บันทึก
 รวมถึงการปฏิบัติตามข้อกำหนดของเว็บไซต์/บริการสื่อที่คุณใช้ เนื้อหาที่ป้องกันด้วย DRM
-หรือจำกัดตามภูมิภาคอาจเล่นในเบราว์เซอร์ไม่ได้ และ ME CAR ไม่มีช่องทางเลี่ยงข้อจำกัดเหล่านั้น
+หรือจำกัดตามภูมิภาคอาจเล่นในเบราว์เซอร์ไม่ได้ และ Me Navigation Browse ไม่มีช่องทางเลี่ยงข้อจำกัดเหล่านั้น
 
 ### 4. การนำทางและความปลอดภัย
 
@@ -193,13 +195,13 @@ ME CAR เป็นแอปนำทางและเบราว์เซอ�
 
 แอปเชื่อมต่อโดยตรงกับเว็บไซต์และเซิร์ฟเวอร์สื่อที่คุณเลือก และใช้ Apple Maps (MapKit)
 กับ Google AdMob บริการเหล่านั้นอยู่ภายใต้ข้อกำหนดและนโยบายความเป็นส่วนตัวของเจ้าของ
-ไม่ใช่ข้อกำหนดเหล่านี้ ME CAR ไม่ได้ควบคุม สนับสนุน หรือรับผิดชอบเนื้อหาของบุคคลที่สาม
+ไม่ใช่ข้อกำหนดเหล่านี้ Me Navigation Browse ไม่ได้ควบคุม สนับสนุน หรือรับผิดชอบเนื้อหาของบุคคลที่สาม
 
 ### 7. โฆษณา
 
 ช่วงทดลองใช้ฟรีมีโฆษณาแบบแบนเนอร์บน iPhone โดยจะขอโฆษณาหลังขั้นตอนขอความยินยอม
 เมื่อกฎหมายกำหนด และสมาชิกจะไม่เห็นโฆษณาที่แอปแสดง เว็บไซต์และวิดีโอจากบุคคลที่สาม
-อาจมีโฆษณาของตนเอง ซึ่ง ME CAR ไม่ได้ควบคุม ไม่มีการแสดงโฆษณาบน CarPlay
+อาจมีโฆษณาของตนเอง ซึ่ง Me Navigation Browse ไม่ได้ควบคุม ไม่มีการแสดงโฆษณาบน CarPlay
 
 ### 8. ทรัพย์สินทางปัญญา
 
